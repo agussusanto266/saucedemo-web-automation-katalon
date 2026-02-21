@@ -1,0 +1,69 @@
+# =========================
+# KATALON DEFAULT
+# =========================
+
+# Reports & Logs
+Reports/
+report/
+Logs/
+.log
+*.log
+
+# Temp files
+Temp/
+bin/
+Libs/
+.cache/
+.settings/
+
+# Drivers
+Drivers/
+
+# Screenshots
+*.png
+
+# Test Suite Collection Reports
+Test Suites/*.tsc
+
+# Console & Debug
+console.properties
+debug.log
+
+# =========================
+# SYSTEM FILES
+# =========================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+
+# =========================
+# IDE (Optional)
+# =========================
+
+# IntelliJ
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# =========================
+# Maven (if used)
+# =========================
+target/
+
+# =========================
+# Node (if using Cypress inside repo)
+# =========================
+node_modules/
+package-lock.json

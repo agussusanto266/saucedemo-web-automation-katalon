@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LGN-TC-001_Success login</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>02d2f775-1339-4e4c-8077-384e0a60bc5d</testCaseGuid>
+</TestCaseEntity>
